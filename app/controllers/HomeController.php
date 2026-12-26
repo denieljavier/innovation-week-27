@@ -31,15 +31,22 @@ header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
 
 $competitions = require dirname(__DIR__, 2) . '/config/competitions.php';
 $registrationForms = require dirname(__DIR__, 2) . '/config/registration_forms.php';
+$photoWalkGuidelines = require dirname(__DIR__, 2) . '/config/photowalk_guidelines.php';
 $competitionCards = [];
 
-foreach ($competitions as $name) {
+foreach ($competitions as $name => $description) {
     $form = $registrationForms[$name] ?? [];
-    $competitionCards[] = [
+    $competition = [
         'name' => $name,
+        'description' => $description,
         'formUrl' => google_form_url($form['form_url'] ?? null),
         'embedUrl' => google_form_embed_url($form['embed_url'] ?? null),
     ];
+    $competitionCards[] = $competition;
+    if ($name === 'PhotoWalk') {
+        $photoWalk = $competition;
+    }
 }
+$photoWalk ??= null;
 
 require dirname(__DIR__) . '/views/layouts/main.php';

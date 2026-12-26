@@ -20,6 +20,7 @@
     <?php require dirname(__DIR__) . '/sections/about.php'; ?>
     <?php require dirname(__DIR__) . '/sections/events.php'; ?>
     <?php require dirname(__DIR__) . '/sections/guidelines.php'; ?>
+    <?php require dirname(__DIR__) . '/sections/photowalk.php'; ?>
     <?php require dirname(__DIR__) . '/sections/program.php'; ?>
     <?php require dirname(__DIR__) . '/sections/prizes.php'; ?>
   </main>

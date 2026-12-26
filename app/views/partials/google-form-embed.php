@@ -12,7 +12,7 @@
 
   <?php $externalFormUrl = $competition['formUrl'] ?? $competition['embedUrl']; ?>
   <?php if ($externalFormUrl !== null): ?>
-    <a class="button button-red form-external-link" href="<?= e($externalFormUrl) ?>" target="_blank" rel="noopener noreferrer">Open registration form in a new tab</a>
+    <a class="button button-red form-external-link" href="<?= e($externalFormUrl) ?>" target="_blank" rel="noopener noreferrer"><?= e($registrationLabel ?? 'Open registration form in a new tab') ?></a>
   <?php else: ?>
     <p class="form-status">Registration form link will be added when it is available.</p>
   <?php endif; ?>

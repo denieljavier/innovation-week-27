@@ -40,7 +40,7 @@ Add the official URLs for each competition in `config/registration_forms.php`:
 
 Use the real URLs supplied by the committee. External links accept `docs.google.com` and `forms.gle`; embed URLs must use `docs.google.com`. The site displays a pending message for a competition without configured URLs.
 
-Competition titles live in `config/competitions.php`. Add the same exact title to `config/registration_forms.php`. The event card and modal are rendered from this configuration.
+Competition titles and available descriptions live in `config/competitions.php`. Add each exact title to `config/registration_forms.php`. PhotoWalk's official rules and rubric live in `config/photowalk_guidelines.php`; its event card links to the dedicated guidelines section. The original `Photo Walk` category remains in the list separately.
 
 ## Competition guidelines
 
