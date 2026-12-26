@@ -1,0 +1,13 @@
+{
+  "name": "acss/innovation-week-2027",
+  "description": "Native PHP event and competition information website for Innovation Week 2027.",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.4"
+  },
+  "config": {
+    "sort-packages": true,
+    "platform-check": true
+  }
+}
